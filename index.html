@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>experiment 2</title>
+  <style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+#wrapper{
+    background-color: grey;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.hero-section{
+    
+    background-color: white;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px ;
+    border-radius: 6px;
+    
+}
+
+.para{
+    color: green;
+    text-decoration: solid;
+    font-size: 38px;
+    text-align: center;
+}
+
+.btn-1{
+    color: white;
+    background-color: #28a745;
+    padding: 10px 100px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-1:hover{
+    background-color: green;
+    transition: all 1s;
+}
+
+.btn-2{
+    color: white;
+    background-color: #f44336;
+    padding: 10px 100px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.btn-2:hover{
+    background-color:red ;
+    transition: all 1s;
+}
+
+  </style>
+</head>
+<body>
+    <div id="wrapper">
+        <div class="hero-section">
+            <p class="para">$<span>0</span></p><br>
+            <button  class="btn-1">Deposit</button> <br>
+            <button  class="btn-2">Withdraw</button>
+        </div>
+
+    </div>
+
+    </div>
+    
+</body>
+</html>
